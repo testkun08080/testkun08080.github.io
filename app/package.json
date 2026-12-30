@@ -19,7 +19,7 @@
     "motion": "^12.38.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "react-streaming": "^0.4.17",
+    "react-streaming": "^0.4.29",
     "tailwindcss": "^4.1.11",
     "three": "^0.184.0",
     "vike": "^0.4.256",
