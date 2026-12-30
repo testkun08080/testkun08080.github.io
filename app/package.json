@@ -25,7 +25,7 @@
     "vike": "^0.4.256",
     "vike-photon": "^0.1.26",
     "vike-react": "^0.6.21",
-    "vite": "^7.3.2"
+    "vite": "^7.3.8"
   },
   "devDependencies": {
     "@testing-library/jest-dom": "^6.9.1",
@@ -36,6 +36,9 @@
     "jsdom": "^27.0.1",
     "leva": "^0.10.1",
     "typescript": "^5.9.0",
-    "vitest": "^3.2.4"
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "tar": "^8.2.1"
   }
 }
